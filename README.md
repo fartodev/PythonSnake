@@ -35,7 +35,6 @@ python game.py
 
 ### Controls
 - **Arrow Keys** or **W/A/S/D** to move the snake
-- **Close window** to quit
 
 ### Objective
 - Eat food to grow longer and increase your score
